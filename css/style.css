@@ -1,0 +1,42 @@
+.box-shadow-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.box-shadow{
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    justify-content: space-between;
+    height: 70vh;
+    margin-right: 200px;
+    font-size: 25px;
+    text-transform: uppercase;
+}
+.box{
+    width: 250px;
+    height: 250px;
+   background: aqua;
+}
+.box-shadow-sample{
+    background: #999;
+    color: #222;
+    width: 450px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-transform: lowercase;
+    font-size: 22px;
+    margin-top: 20px;
+    border: 15px black solid;
+}
+.color{
+    margin: 15px 0;
+}
+.inset{
+    margin: 0px 15px;
+    transform: scale(2);
+}

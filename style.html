@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="box-shadow-content">
+        <div class="box-shadow">
+        <label for="shift-right">Shift right: <span class="shift-right-value">30</span></label>
+        <input type="range" class="shift-right" min="-100" max="100" value="0" step="1">
+
+        <label for="shift-down">Shift down: <span class="shift-down-value">30</span></label>
+        <input type="range" class="shift-down" min="-100" max="100" value="0" step="1">
+
+        <label for="spread">spread: <span class="spread-value">30</span></label>
+        <input type="range" class="spread" min="0" max="100" value="0" step="1">
+
+        <label for="blur">Blur: <span class="blur-value">30</span></label>
+        <input type="range" class="blur" min="0" max="50" value="50" step="1">
+
+        <label for="color">Color: <input type="color" class="color" min="0" max="50" value="50" step="1"></label> 
+        
+        <label for="inset">Inset:<input type="checkbox" class="inset"></label>
+        
+
+        <div class="box-shadow-sample">
+        </div>
+    </div>
+    <div class="box"></div>
+    </div>
+    <script src="./script/script.js"></script>
+</body>
+</html>
